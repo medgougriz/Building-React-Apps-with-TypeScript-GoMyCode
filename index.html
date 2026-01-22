@@ -1,13 +1,45 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>webapp</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق السيارات</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 تطبيق إدارة السيارات</h1>
+        
+        <div class="form-section">
+            <h2>أضف سيارة جديدة</h2>
+            <form id="carForm">
+                <div class="form-group">
+                    <label for="make">الماركة:</label>
+                    <input type="text" id="make" placeholder="مثل: Toyota" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="model">الموديل:</label>
+                    <input type="text" id="model" placeholder="مثل: Camry" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="year">السنة:</label>
+                    <input type="number" id="year" placeholder="مثل: 2023" required>
+                </div>
+                
+                <button type="submit" class="btn-add">إضافة السيارة</button>
+            </form>
+        </div>
+
+        <div class="cars-section">
+            <h2>السيارات المضافة</h2>
+            <div id="carsList" class="cars-list">
+                <p class="empty-message">لا توجد سيارات بعد</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="dist/script.js"></script>
+</body>
 </html>

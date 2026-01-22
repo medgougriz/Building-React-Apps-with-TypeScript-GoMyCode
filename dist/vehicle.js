@@ -1,0 +1,19 @@
+"use strict";
+// Implement a class named Car that implements the Vehicle interface
+class Car {
+    // Constructor that initializes the make, model, and year properties
+    constructor(make, model, year) {
+        this.make = make;
+        this.model = model;
+        this.year = year;
+    }
+    // Implement the start method to log "Car engine started" to the console
+    start() {
+        console.log("Engine started");
+        console.log("Car engine started");
+    }
+}
+// Create an instance of the Car class and initialize it with some values
+const myCar = new Car("Toyota", "Camry", 2023);
+// Call the start method on the instance to verify it works
+myCar.start();
